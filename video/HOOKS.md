@@ -47,7 +47,7 @@ Ordre conseillé : 1, 2, 8, 4, 3. Pour 2 et 5, ne montrer ni personnage de studi
 ## Script prêt : « Le mannequin »
 
 <!-- script -->
-En 1976, une équipe télé casse le bras d'un mannequin. Dedans, il y a un os.
+En 1976, une équipe de télé casse le bras d'un mannequin. Dedans, il y a un os !
 Ce mannequin, c'est un vrai mort. Elmer, braqueur de trains, abattu en 1911.
 Personne ne réclame le corps. Alors le croque-mort l'expose. Cinq cents la visite !
 Puis des forains l'emmènent. De foire en foire, tout le monde oublie qu'il est vrai.
@@ -60,6 +60,6 @@ La dernière phrase s'enchaîne avec la première : la vidéo tourne en boucle.
 **Ce que le script laisse de côté**
 - Les sources divergent sur ce qui s'est détaché : le bras pour History.com, peut-être un doigt selon [Gizmodo](https://gizmodo.com/the-strange-odyssey-of-an-oklahoma-outlaws-long-lost-l-1738147139).
 - L'équipe préparait un épisode de « L'Homme qui valait trois milliards » : le titre n'est pas cité.
-- Le prix de 5 cents vient de [Wikipédia](https://en.wikipedia.org/wiki/Elmer_McCurdy), à recouper avant l'enregistrement.
+- Le prix de 5 cents est confirmé par [Snopes](https://www.snopes.com/fact-check/dead-man-gawking/).
 
 **Traitement** : le mort reste un mannequin de dessin animé, raide et comique. Pas de sang ni de détail macabre.
