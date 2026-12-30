@@ -21,7 +21,7 @@ Vues relevées sur YouTube le 30/12/2026 (recherche par sujet). TikTok n'affiche
 
 1. **La conséquence folle d'abord**, jamais le nom de la personne ni « saviez-vous que ».
 2. **Image choc dès la première image.** L'action a déjà commencé : pas de logo, pas de plan d'installation.
-3. **12 mots maximum**, compréhensibles sans contexte, dits en 3 secondes environ.
+3. **15 mots maximum**, compréhensibles sans contexte, avec le choc dans les 3 premières secondes.
 4. **Un trou à combler** : la phrase dit quoi, jamais pourquoi.
 5. **Deuxième coup avant 6 s** : une info pire que la première.
 6. **Boucle** : la dernière phrase s'enchaîne avec la première.
