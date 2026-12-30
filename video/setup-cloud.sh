@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 # Prepares a Linux / Claude Code cloud machine for the 2-5d-skill (Blender 5 from PyPI, no GPU).
-# The drawing engine is a separate step: see README.md.
 set -euo pipefail
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 home="${SHORTS_HOME:-$HOME/.2-5d-skill}"
@@ -23,5 +22,17 @@ chmod +x /usr/local/bin/blender
 mkdir -p "$HOME/.claude/skills"
 cp -r "$here/skill/2-5d-skill" "$HOME/.claude/skills/"
 
-blender --version
-"$py" "$here/skill/2-5d-skill/scripts/short.py" check || true
+# Drawing engine by paullabs, at the commit the skill is pinned to
+if [ ! -f "$home/engine/historia.py" ]; then
+  commit="$(sed -n 's/^COMMIT = "\(.*\)"$/\1/p' "$here/skill/2-5d-skill/scripts/short.py")"
+  src="$(mktemp -d)"
+  git -C "$src" init -q
+  git -C "$src" fetch -q --depth 1 https://github.com/paullabs/historias-em-codigo "$commit"
+  git -C "$src" checkout -q FETCH_HEAD
+  cp -r "$src/skills/historias-em-codigo" "$home/engine"
+  cp "$src/LICENSE" "$home/engine/LICENSE"
+  rm -rf "$src"
+fi
+short="$here/skill/2-5d-skill/scripts/short.py"
+"$py" "$short" setup
+"$py" "$short" check

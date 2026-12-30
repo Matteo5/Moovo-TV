@@ -7,6 +7,7 @@ Vidéos verticales 1080x1920 : personnages 2D plats dans des décors 3D, calés 
 | `PROMPTS.md` | Tous les prompts du site, avec une version française |
 | `STRUCTURE.md` | Découpage de la vidéo de démo, recette et gabarit |
 | `skill/2-5d-skill/` | Le skill d'origine, non modifié |
+| `modele-moovo/` | Scène de départ à la DA Moovo TV (5 s, 2 plans), aperçu dans `planche.jpg` |
 | `install.ps1` | Installation sur Windows |
 | `setup-cloud.sh`, `blender-headless.py` | Installation sur une machine Linux / Claude Code cloud |
 
@@ -26,19 +27,36 @@ Garde un chemin court : les chemins longs font échouer des fichiers, parfois sa
 
 - **Rendu lent sans carte graphique** : l'auteur annonce 11 h 30 pour 48 s sur un portable i7. L'option `--gpu` existe, mais elle est expérimentale sous Windows.
 - **Voix** : à enregistrer soi-même (ou service avec droits commerciaux). Le modèle qui cale les mots (environ 500 Mo) se télécharge à la première utilisation. En français, ajouter `--lang fr`.
-- **Machine cloud** : `bash video/setup-cloud.sh` installe Blender (via PyPI) et les paquets. Le moteur de dessin s'installe à part : `~/.2-5d-skill/venv/bin/python video/skill/2-5d-skill/scripts/short.py setup`.
+- **Machine cloud** : `bash video/setup-cloud.sh` installe tout (Blender via PyPI, paquets, moteur). Le modèle qui cale les mots sur la voix vient de Hugging Face : l'hôte doit être autorisé dans l'environnement.
 - **Licence** : vidéos autorisées, y compris monétisées ou pour des clients. Revente du skill ou du moteur interdite, crédit à conserver : [historias-em-codigo par paullabs](https://github.com/paullabs/historias-em-codigo), skill par [@treyscalez](https://x.com/treyscalez).
 
+## Partir de la scène Moovo
+
+```powershell
+$py = "$HOME\.2-5d-skill\venv\Scripts\python.exe"
+$short = "$HOME\.claude\skills\2-5d-skill\scripts\short.py"
+Copy-Item .\video\modele-moovo C:\shorts\moovo -Recurse
+& $py $short proof C:\shorts\moovo A:40 B:112   # 2 images fixes
+& $py $short sound C:\shorts\moovo
+& $py $short draft C:\shorts\moovo              # brouillon animé
+& $py $short final C:\shorts\moovo              # 1080x1920
+```
+
+Les couleurs et la lumière sont dans `plano.py` (`NOITE`, `VIRADA`), le décor et le téléviseur dans `mundo.py`, le héros dans `cena2d.py`.
+
 ## Proposition de DA Moovo TV (à valider)
+
+![Nuit du logo, puis bascule magenta](modele-moovo/planche.jpg)
 
 On garde la recette de `STRUCTURE.md`, mais pas l'univers émeus et désert, qui est celui de l'auteur.
 
 - **Sujets** : histoires vraies et absurdes de la télé, du cinéma et des séries. Le lien avec l'appli est naturel, sans faire de pub dans l'histoire.
 - **Monde** : la nuit du logo (`#030919` à `#2c4076`), avec des décors éclairés par les écrans : salon, plateau, régie, toits et antennes.
 - **Bascule** : quand l'histoire tourne mal, la lumière passe au magenta et à l'orange du logo.
-- **Héros** : un personnage récurrent en jaune `#ffd23f`, couleur absente du décor bleu.
+- **Héros** : un personnage récurrent en veste jaune `#ffd23f` et casquette rayée bleu nuit.
+- **Objet fétiche** : le vieux téléviseur en bois, dont la mire reprend les cinq couleurs de la traînée du logo. Il peut revenir dans chaque vidéo.
 - **Transitions** : objets de télé flous devant l'objectif (rideau de plateau, pile de cassettes, câble, pied de projecteur).
-- **Sous-titres** : Montserrat 900, blanc froid `#f3f5ff`, contour `#030919`.
+- **Sous-titres** : blanc gras à contour noir (Archivo Black, police du moteur). Passage en Montserrat 900 possible plus tard.
 - **Fin** : logo Moovo TV et sa traînée, 1 s maximum, après la chute.
 
 Pas de vraie personne reconnaissable ni de vraie marque ou chaîne à l'image.
