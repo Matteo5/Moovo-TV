@@ -65,3 +65,23 @@ def C():
     for x in (-1.75, 1.85): caixa('post', (.24, .22, 4.4), (x, .88, 2.2), mtex('post', 'dormente', (.8, .8), alt='dormente_alt', rug=.85, tinta='#5A6AC8', cor_mul=1.3), eixo=2, bis=.03)
     JO.lampiao((-1.32, .30, .44), s=1.7, luz_=46); N.caixote((-1.32, .32, 0), (.72, .52, .43), .12); JO.moedas((-.92, -.35, 0), s=1.6); JO.rolo_corda((1.55, .2, 0), .24)
     luz((-1.5, -.6, 1.1), 16, '#FFC060', .3) ; luz((1.1, -1.9, 2.5), 50, '#E4EAFF', .5)
+
+def G():
+    mundo('ceu4_noite', amb='#5A78F4', forca=1.0, rot=120, chao='#1C2D5E'); sol(plano.SOL, 2.0, '#B8CCFF')
+    gd = mtex('grass', 'terra', (.5, .5), rug=.95, tinta='#5A74D8', cor_mul=1.3); caixa('ground', (20, 16, .2), (0, 2.5, -.1), gd, bis=0)
+    a, b = mat('strA', '#C23A8C', rug=.85), mat('strB', '#F3E9FF', rug=.85)
+    for i in range(18): cil('stripe', .16, 5.4, (-2.72 + i * .32, 2.35 + .04 * (i % 2), 2.7), a if i % 2 else b, n=18)      # striped tent wall
+    wd = mtex('crateA', 'tabuado9', (.8, .8), alt='tabuado9_alt', fb=.5, rug=.7, tinta='#C88A54', cor_mul=1.7); wi = mtex('crateB', 'tabuado9', (.8, .8), alt='tabuado9_alt', fb=.5, rug=.8, tinta='#7A4E3A', cor_mul=1.4)
+    caixa('step', (1.7, 1.2, .28), (0, .95, .14), wd, eixo=0, bis=.03); caixa('back', (1.10, .08, 2.25), (0, 1.40, 1.42), wi, eixo=2, bis=.02)          # upright display box
+    for sx in (-1, 1): caixa('side', (.10, .62, 2.25), (sx * .58, 1.12, 1.42), wd, eixo=2, bis=.03)
+    caixa('top', (1.36, .70, .12), (0, 1.10, 2.60), wd, eixo=0, bis=.03)
+    caixa('sign', (1.95, .10, .62), (0, .86, 3.02), mat('signb', '#1B2A66', rug=.6), bis=.05); letreiro('5 CENTS', (0, .78, 3.02), 1.62, '#FFD23F')
+    for i in range(26):                                                    # bulbs around the sign
+        t = i / 26. * 2 * (1.95 + .62); L_ = [(1.95, 1, 0), (.62, 0, -1), (1.95, -1, 0), (.62, 0, 1)]; x, z = -.975, 3.33
+        for d, ux, uz in L_:
+            m_ = min(t, d); x += ux * m_; z += uz * m_; t -= m_
+            if t <= 0: break
+        k = TRAIL[i % 5]; torno('bulb', [(.001, -.05), (.04, -.035), (.055, 0), (.04, .035), (.001, .05)], (x, .78, z), mat('bulb' + k, k, emi=2.0), n=14)
+    cil('bucket', .20, .30, (0, .45, .17), mat('bucket', '#FF8A1F', rug=.5), r2=.25, bis=.01); JO.moedas((0, .42, .30), s=1.2); JO.moedas((.55, .10, 0), s=1.3)
+    N.caixote((-1.75, .95, 0), (.9, .6, .5), .1); JO.lampiao((-1.75, .95, .50), s=1.5, luz_=30)
+    luz((0, -.3, 2.9), 40, '#FFE2AE', .4); luz((-1.6, -2.0, 2.6), 50, '#CFE0FF', .5); luz((1.7, -1.9, 2.4), 40, '#FFC0E0', .5)

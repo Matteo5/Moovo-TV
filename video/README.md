@@ -7,8 +7,8 @@ Vidéos verticales 1080x1920 : personnages 2D plats dans des décors 3D, calés 
 | `PROMPTS.md` | Tous les prompts du site, avec une version française |
 | `STRUCTURE.md` | Découpage de la vidéo de démo, recette et gabarit |
 | `HOOKS.md` | Vues réelles par sujet, règles de hook, 10 histoires sourcées et un script |
-| `demo-mannequin/` | Démo de 9,3 s : l'accroche du mannequin, sources du projet et voix |
-| `voix-gemini.py` | Voix off avec Gemini (clé API nécessaire, pas encore essayé avec une vraie clé) |
+| `demo-mannequin/` | Démo de 11,5 s : l'accroche du mannequin, sources du projet et voix |
+| `voix-gemini.py` | Voix off avec Gemini (clé API nécessaire, quelques essais gratuits par jour) |
 | `skill/2-5d-skill/` | Le skill d'origine, non modifié |
 | `modele-moovo/` | Scène de départ à la DA Moovo TV (5 s, 2 plans), aperçu dans `planche.jpg` |
 | `install.ps1` | Installation sur Windows |

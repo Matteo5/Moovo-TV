@@ -137,5 +137,5 @@ Appli installée sur iPhone 16 depuis un Mac (Xcode 27, signature « Personal Te
 - **Moteur** : `paullabs/historias-em-codigo`, version figée par le skill, installé par les deux scripts (il n'est pas copié dans le repo).
 - **`video/modele-moovo/`** : première scène à la DA Moovo TV (toit la nuit, téléviseur à la mire du logo, héros en jaune, bascule magenta). DA validée.
 - **`video/HOOKS.md`** : vues YouTube relevées par sujet, règles de hook et 10 histoires vraies sourcées.
-- **`video/demo-mannequin/`** : démo de l'accroche « Le mannequin » (9,3 s, voix IA provisoire). Suite : voix Gemini via `video/voix-gemini.py`, puis les scènes restantes.
+- **`video/demo-mannequin/`** : démo de l'accroche « Le mannequin » (11,5 s, voix Gemini « Puck »). Suite : écrire le reste de l'histoire.
 - Vérifié sur machine cloud : installation complète, images fixes, musique, brouillon animé, sous-titres accentués et rendu final 1080x1920 (18 min pour 5 s sur 4 cœurs, soit environ 3 h pour 48 s). **Pas encore testé** : `install.ps1` sur Windows et le calage sur une vraie voix française.

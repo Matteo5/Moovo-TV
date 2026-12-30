@@ -1,22 +1,23 @@
 """Voice a story with Gemini text to speech, one take for the whole script.
 
-  python voix-gemini.py PROJECT [--voice Charon] [--model gemini-3.8-flash-tts]
+  python voix-gemini.py PROJECT [--voice Puck] [--model gemini-3.8-flash-tts]
 
-Reads PROJECT/roteiro.tsv (last column = spoken text) and writes PROJECT/voix.wav.
+Reads PROJECT/voix.txt if present, else PROJECT/roteiro.tsv (last column), and writes PROJECT/voix.wav.
+Direct the voice with short tags inside the text: [excited, fast], [whispering], [serious].
+Longer written directions are read aloud by this model, so keep them out.
+The free tier allows few takes a day (error 429 when used up).
 Key: environment variable GEMINI_API_KEY. In a cloud session the network secret of the
 environment (host generativelanguage.googleapis.com, header x-goog-api-key) replaces it.
 """
 import argparse, base64, json, os, pathlib, sys, urllib.error, urllib.request, wave
 
-STYLE = ("Lis ce texte en français, comme un conteur de vidéos courtes : rythme rapide, ton complice et un peu "
-         "incrédule, une vraie surprise sur chaque chute. Prononce « un os » en faisant entendre le s.")
-
 p = argparse.ArgumentParser()
-p.add_argument("project"); p.add_argument("--voice", default="Charon"); p.add_argument("--model", default="gemini-3.8-flash-tts")
+p.add_argument("project"); p.add_argument("--voice", default="Puck"); p.add_argument("--model", default="gemini-3.8-flash-tts")
 a = p.parse_args()
 folder = pathlib.Path(a.project).expanduser()
-lines = [l.split("\t")[-1].strip() for l in (folder / "roteiro.tsv").read_text(encoding="utf-8").splitlines() if l.strip()]
-body = {"contents": [{"parts": [{"text": STYLE + "\n\n" + "\n".join(lines)}]}],
+txt = folder / "voix.txt"
+lines = txt.read_text(encoding="utf-8").splitlines() if txt.exists() else [l.split("\t")[-1].strip() for l in (folder / "roteiro.tsv").read_text(encoding="utf-8").splitlines() if l.strip()]
+body = {"contents": [{"parts": [{"text": "\n".join(lines)}]}],
         "generationConfig": {"responseModalities": ["AUDIO"],
                              "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": a.voice}}}}}
 req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{a.model}:generateContent",
