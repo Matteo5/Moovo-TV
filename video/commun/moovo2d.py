@@ -26,6 +26,7 @@ def star(Q, q, P, q0, r=360, dur=7, cor='#FFF6D0'):
 def tag(Q, q, q0, q1, txt, P, dx, dy, t=116, cor='#F2303A'):
     """label with an arrow to a point of the world, kept inside the frame"""
     if not q0 <= q < q1: return
+    while skia.Font(fonte(), t).measureText(txt) + 68 > 820: t -= 2
     p = proj(q, P)[0]; k = salta(q - q0, 1., .3, .5); a = min(1, (q1 - q) / 5); w = skia.Font(fonte(), t).measureText(txt) / 2 + 34; y = max(float(p[1] + dy), 190); x = min(max(float(p[0] + dx), w * 1.25 + 24), 1050 - w * 1.25)
     x0, y0 = x + (-60 if dx > 0 else 60), y + 58; ux, uy = float(p[0]) - x0, float(p[1]) - y0; n = math.hypot(ux, uy); vx, vy = ux / n, uy / n; x1, y1 = x0 + vx * (n - 20) * k, y0 + vy * (n - 20) * k; h = [(x1, y1), (x1 - vx * 70 - vy * 46, y1 - vy * 70 + vx * 46), (x1 - vx * 70 + vy * 46, y1 - vy * 70 - vx * 46)]
     Q.pinta(lambda c: (c.drawLine(x0, y0, x1 - vx * 24, y1 - vy * 24, S(44)), c.drawPath(pol(h), S(26)), c.drawLine(x0, y0, x1 - vx * 24, y1 - vy * 24, S(26, cor)), c.drawPath(pol(h), F(cor)), c.save(), c.translate(x, y), c.scale(k, k), c.rotate(-4), c.drawPath(ret(-w, -t * .68, w, t * .68, 22), S(16)), c.drawPath(ret(-w, -t * .68, w, t * .68, 22), F(cor)), letra(c, txt, 0, 0, t, '#FFFFFF', '#5A0A14', .08), c.restore()), alfa=a)
