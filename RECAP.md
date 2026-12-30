@@ -130,3 +130,8 @@ Appli installée sur iPhone 16 depuis un Mac (Xcode 27, signature « Personal Te
 - **Corrigé** : le pavé de code (contrôle parental) effaçait chaque chiffre dès sa saisie ; `setParentalPin` retirait la lettre D au lieu des non-chiffres.
 - Vérifié : sélecteur, code de playlist, changement de playlist, migration 1.5 et réglages dans le navigateur ; page du téléphone contre un faux serveur ; APK de débogage 1.6 compilé. **Pas encore testé sur une vraie TV.**
 - **Signature** : `android/keystore.properties` de ce PC pointe sur l'ancienne clé (`moovo-release.jks`, SHA-256 `dae8c8c5…1dd4`). La 1.5 est signée avec la nouvelle (`2243ac55…e916`, `~/Moovo-TV-signature/`, absente de ce PC) : construire l'APK 1.6 publié avec la nouvelle clé, sinon il ne s'installera pas par-dessus.
+
+## 30 décembre 2026 : outils pour les vidéos TikTok 2.5D
+
+- **`video/`** : skill `2-5d-skill` (persos 2D dans des décors 3D, Blender + Python), tous ses prompts traduits, découpage de la vidéo de démo, scripts d'installation Windows et cloud, proposition de DA Moovo TV. Point d'entrée : `video/README.md`.
+- Vérifié sur machine cloud : Blender 5.3 et paquets Python installés, rendu d'une image de test. **Pas encore testé** : `install.ps1` sur Windows, le moteur de dessin et une vidéo complète.
