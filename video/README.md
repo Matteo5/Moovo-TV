@@ -8,6 +8,10 @@ Vidéos verticales 1080x1920 : personnages 2D plats dans des décors 3D, calés 
 | `STRUCTURE.md` | Découpage de la vidéo de démo, recette et gabarit |
 | `HOOKS.md` | Vues réelles par sujet, règles de hook, 10 histoires sourcées et un script |
 | `demo-mannequin/` | Démo de 11,5 s : l'accroche du mannequin, sources du projet et voix |
+| `HISTOIRES.md` | Vidéos produites, faits vérifiés et méthode pour en faire d'autres |
+| `collant/`, `internet/`, `direct/` | Trois autres vidéos de 11 à 12 s, même style |
+| `commun/` | Personnages, télé, étiquettes et décors partagés |
+| `serre-voix.py`, `cale-voix.py` | Resserrer une voix, puis placer chaque mot |
 | `voix-gemini.py` | Voix off avec Gemini (clé API nécessaire, quelques essais gratuits par jour) |
 | `skill/2-5d-skill/` | Le skill d'origine, non modifié |
 | `modele-moovo/` | Scène de départ à la DA Moovo TV (5 s, 2 plans), aperçu dans `planche.jpg` |
