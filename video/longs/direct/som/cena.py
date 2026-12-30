@@ -1,0 +1,25 @@
+# Sound of the full "live by mistake" story.
+import os, sys; sys.path.insert(0, os.path.expanduser('~/shorts/longs/commun'))
+from suite_som import *
+PANCADAS = ((45, 5, .5), (382, 7, .7), (417, 6, .6), (444, 4, .3), (560, 4, .3), (583, 6, .6), (786, 5, .5), (833, 6, .6), (874, 6, .5), (952, 5, .4), (990, 5, .5), (1071, 4, .3), (1227, 7, .7), (1347, 7, .8), (1419, 4, .4), (1481, 5, .4), (1540, 5, .5))
+CAM = -13
+def efeitos(X):
+    X.amb(norm(gente_(3.4, 24, 5)), 107, 211, -30); X.amb(norm(gente_(6.0, 24, 6)), 399, 583, -29); X.amb(norm(vento(1.4, 2)), 65, 107, -29); X.amb(norm(gente_(2.5, 24, 7)), 1464, 1540, -29)
+    X(pop(300, 900), 24, -19); X(baque(.5, 55, 4), 45, -7); X(espanto(.6, 3), 46, -16, .3); [X(tinido(330, 1.8, 7), 66 + 18 * i, -10) for i in range(2)]; [X(passo(i, 200), 70 + 8 * i, -18, -.2 + .1 * i) for i in range(5)]; X(boing(.3, 330, 6), 80, -21, -.4)
+    X(pop(500, 1200), 118, -15); [X(madeira(900 if i % 2 else 700, .08, i), 122 + 9 * i, -21) for i in range(5)]; X(pop(300, 1000), 168, -14); [X(madeira(1500 + 60 * (i % 4), .04, i), 174 + 2 * i, -21) for i in range(14)]
+    X(pop(500, 1200), 230, -15); X(brilho_(('E6', 'G6', 'B6')), 258, -17); X(pop(300, 1000), 288, -14); [X(madeira(230, .35, 4), 296 + 11 * i, -10) for i in range(2)]; X(baque(.4, 60, 3), 318, -9); X(pop(500, 1300), 318, -14)
+    X(pop(300, 900), 361, -16); X(corta_(5), 382, -8); X(baque(.6, 48, 5), 382, -6); X(espanto(.8, 4, 20), 384, -14)
+    X(madeira(170, .4, 2), 401, -8, -.4); [X(passo(i, 230), 404 + 4 * i, -14, -.5 + .06 * i) for i in range(5)]; X(baque(.5, 54, 6), 417, -7, -.2); [X(madeira(1000 if i % 2 else 760, .07, i), 446 + 4 * i, -16) for i in range(7)]; X(pop(300, 1000), 477, -13); X(boing(.35, 260, 9), 528, -15, .3); X(pop(500, 1400), 532, -12, .3); X(pop(300, 900), 545, -13, -.2); X(pop(500, 1400), 560, -12, .3); X(brilho_(), 562, -14)
+    X(corta_(5), 583, -8); X(baque(.5, 52, 5), 583, -7); [X(passo(i, 210), 588 + 5 * i, -13, .3 - .08 * i) for i in range(9)]; [X(fibra(.2, i), 585 + 4 * i, -17, .3) for i in range(3)]
+    [X(zunido(.16, 1200, 2600, i), 634 + 5 * i, -16, -.2) for i in range(7)]; X(pop(500, 1200), 632, -15); X(madeira(520, .12, 3), 650, -10); X(pop(500, 1200), 648, -14); X(pop(300, 1000), 690, -13); X(boing(.4, 230, 9), 714, -18)
+    X(brilho_(('C6', 'E6', 'G6')), 742, -15); X(baque(.4, 60, 3), 786, -9); X(boing(.6, 120, 7), 790, -17, .3); X(assobio_cai(.7, 900, 180), 813, -13, .3); X(corta_(4), 833, -9, .3); X(baque(.6, 46, 6), 833, -6); [X(baque(.16, 58, i), 856 + 9 * i, -9) for i in range(7)]; X(baque(.5, 52, 5), 874, -8); [X(madeira(900, .06, i), 866 + 14 * i, -22) for i in range(3)]
+    X(pop(300, 1000), 917, -13, -.3); X(espanto(.5, 4), 952, -14, .3); X(baque(.5, 54, 4), 953, -9); X(boing(.4, 250, 9), 962, -17, .3); X(risada(.9, 4, 190), 972, -21); X(corta_(4), 990, -10); X(baque(.6, 48, 5), 990, -7); X(risada(1.0, 6, 210), 1004, -20)
+    X(pop(300, 1000), 1030, -14); [X(passo(i, 220), 1034 + 4 * i, -19) for i in range(9)]; X(corta_(5), 1071, -11); X(baque(.4, 60, 4), 1072, -9); [X(pop(300, 1000), 1108 + 15 * i, -13) for i in range(3)]; X(aplauso(1.2, 4, 40), 1124, -22)
+    X(pop(500, 1200), 1160, -15, -.2); X(boing(.3, 260, 6), 1200, -19); X(norm(zunido(.4, 300, 1500)), 1229, -13, -.1); X(espanto(.8, 3), 1229, -9, -.2); X(baque(.6, 48, 5), 1227, -6); X(tinido(1800, .3, 5), 1234, -14, -.2); X(madeira(300, .2, 4), 1236, -14, -.2)
+    X(pop(500, 1200), 1262, -15); [X(passo(i, 200), 1264 + 5 * i, -16, .4 - .08 * i) for i in range(5)]; X(pop(500, 1200), 1290, -15); X(baque(.6, 46, 6), 1347, -4); X(madeira(240, .3, 4), 1347, -7); X(assobio_cai(.7, 700, 180), 1351, -15, .3)
+    [X(tinido(1200 + 45 * i, .1, i), 1375 + 2 * i, -19) for i in range(17)]; X(brilho_(), 1410, -12); X(viva(1.1, 6, 12), 1398, -20); X(baque(.4, 58, 4), 1419, -9); X(risada(.9, 3, 160), 1440, -18, -.3); X(risada(.9, 5, 250), 1444, -19, .3)
+    X(espanto(.4, 1), 1481, -10, -.5); X(pop(300, 900), 1481, -13); X(boing(.35, 260, 9), 1498, -17, .3); X(corta_(4), 1519, -10); X(baque(.4, 58, 4), 1519, -9); X(corta_(5), 1540, -8); X(baque(.5, 50, 5), 1540, -8)
+def musica(Mu):
+    m = Mu(12, 0); tiptoe(m, 0, 44); hit(m, 45, -4); waltz(m, 66, 106); bouncy(m, 109, 209); tiptoe(m, 213, 286); tension(m, 288, 316); hit(m, 318, -5, False); tiptoe(m, 330, 360); tension(m, 361, 381); m.mudo.append((379, 382)); hit(m, 382); western(m, 402, 474, 1); tiptoe(m, 477, 530); bouncy(m, 532, 580)
+    western(m, 584, 629, 1); bouncy(m, 632, 736); waltz(m, 740, 784); tension(m, 786, 832); m.mudo.append((820, 833)); hit(m, 833); tension(m, 846, 914, 1, 'A3 D#4 F#4'); m.mudo.append((916, 948)); hit(m, 952, -3, False); bouncy(m, 964, 988); hit(m, 990, -2, False); bouncy(m, 1002, 1025, 0); tiptoe(m, 1028, 1068); m.mudo.append((1069, 1074)); waltz(m, 1076, 1150)
+    tiptoe(m, 1154, 1210); tension(m, 1212, 1226, 2); hit(m, 1227); western(m, 1238, 1259); waltz(m, 1262, 1342); m.mudo.append((1343, 1347)); hit(m, 1347); tiptoe(m, 1358, 1371, -1); waltz(m, 1374, 1462); tiptoe(m, 1466, 1518); hit(m, 1519, -4); tension(m, 1530, 1539, 2); hit(m, 1540, -2); return m
