@@ -44,5 +44,5 @@ Pour la version longue, en plus :
 - `longs/commun/` contient les décors (`suite3d.py`), personnages et bulles (`suite2d.py`) et musiques (`suite_som.py`) réutilisables.
 - `python longs/commun/blocs.py DOSSIER IMAGES` découpe les sous-titres.
 - `longs/pv.sh DOSSIER "SCENE:image"` montre des images fixes ; `longs/dry.py` joue toute l'animation sur fond vide et trouve les plantages en une minute.
-- `python commun/short36.py final DOSSIER --lanes 3` rend la vidéo. Compter 1 h à 1 h 30 pour 50 s sur un processeur à 4 cœurs.
+- `python commun/short36.py final DOSSIER --lanes 3` rend la vidéo. Compter environ 2 h pour 50 s sur un processeur à 4 cœurs. `longs/queue.sh` enchaîne tous les rendus et reprend là où il s'est arrêté ; `longs/planche.sh VIDEO SORTIE.jpg 21 10` fait une planche de contrôle.
 - Les scripts cherchent les projets dans `~/shorts/` : y copier `commun/`, `longs/` et les accroches.

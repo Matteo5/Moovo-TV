@@ -52,8 +52,8 @@ def deskfront(Q, q, x0):
     parede(Q, q, (x0, .34, .50), 1., d, (-1.3, 1.3, -.7, .6))
 def colour_title(Q, q, q0, q1, txt, y=330):
     def fn(c, k):
-        c.save(); c.translate(540, y); c.scale(k, k); w = 940; x = -w / 2 + 40; f = skia.Font(fonte(), 128); tot = f.measureText(txt); x = -tot / 2
-        for i, ch in enumerate(txt): a = f.measureText(ch); letra(c, ch, x + a / 2, 12 * math.sin(q * .3 + i * .7), 128, TRAIL[i % 5], '#FFFFFF' if False else TR, .14); x += a
+        c.save(); c.translate(540, y); c.scale(k, k); w = 940; x = -w / 2 + 40; f = skia.Font(fonte(), 128); z = min(128, 128 * 850 / f.measureText(txt)); f = skia.Font(fonte(), z); tot = f.measureText(txt); x = -tot / 2
+        for i, ch in enumerate(txt): a = f.measureText(ch); letra(c, ch, x + a / 2, 12 * math.sin(q * .3 + i * .7), z, TRAIL[i % 5], '#FFFFFF' if False else TR, .14); x += a
         c.restore()
     onscreen(Q, q, q0, q1, fn)
 # ---- S2: the secret
