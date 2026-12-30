@@ -135,5 +135,6 @@ Appli installée sur iPhone 16 depuis un Mac (Xcode 27, signature « Personal Te
 
 - **`video/`** : skill `2-5d-skill` (persos 2D dans des décors 3D, Blender + Python), tous ses prompts traduits, découpage de la vidéo de démo, scripts d'installation Windows et cloud, proposition de DA Moovo TV. Point d'entrée : `video/README.md`.
 - **Moteur** : `paullabs/historias-em-codigo`, version figée par le skill, installé par les deux scripts (il n'est pas copié dans le repo).
-- **`video/modele-moovo/`** : première scène à la DA Moovo TV (toit la nuit, téléviseur à la mire du logo, héros en jaune, bascule magenta). DA à valider.
+- **`video/modele-moovo/`** : première scène à la DA Moovo TV (toit la nuit, téléviseur à la mire du logo, héros en jaune, bascule magenta). DA validée.
+- **`video/HOOKS.md`** : vues YouTube relevées par sujet, règles de hook et 10 histoires vraies sourcées.
 - Vérifié sur machine cloud : installation complète, images fixes, musique, brouillon animé, sous-titres accentués et rendu final 1080x1920 (18 min pour 5 s sur 4 cœurs, soit environ 3 h pour 48 s). **Pas encore testé** : `install.ps1` sur Windows et le calage sur une vraie voix française.

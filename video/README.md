@@ -6,6 +6,7 @@ Vidéos verticales 1080x1920 : personnages 2D plats dans des décors 3D, calés 
 |---|---|
 | `PROMPTS.md` | Tous les prompts du site, avec une version française |
 | `STRUCTURE.md` | Découpage de la vidéo de démo, recette et gabarit |
+| `HOOKS.md` | Vues réelles par sujet, règles de hook, 10 histoires sourcées et un script |
 | `skill/2-5d-skill/` | Le skill d'origine, non modifié |
 | `modele-moovo/` | Scène de départ à la DA Moovo TV (5 s, 2 plans), aperçu dans `planche.jpg` |
 | `install.ps1` | Installation sur Windows |
@@ -44,7 +45,7 @@ Copy-Item .\video\modele-moovo C:\shorts\moovo -Recurse
 
 Les couleurs et la lumière sont dans `plano.py` (`NOITE`, `VIRADA`), le décor et le téléviseur dans `mundo.py`, le héros dans `cena2d.py`.
 
-## Proposition de DA Moovo TV (à valider)
+## DA Moovo TV (validée le 30/12/2026)
 
 ![Nuit du logo, puis bascule magenta](modele-moovo/planche.jpg)
 
