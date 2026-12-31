@@ -30,6 +30,24 @@ Chaque vidéo est un seul projet de plus d'une minute (plus de collage accroche 
 
 **Disque dur.** 8 000 bitcoins, deux disques identiques, plan avec robots et IA, refus de la mairie, procès perdu en janvier 2025 et appel refusé en mars 2025 : [Wikipédia](https://en.wikipedia.org/wiki/Bitcoin_buried_in_Newport_landfill), [Local Government Lawyer](https://localgovernmentlawyer.co.uk/litigation-and-enforcement/400-litigation-news/60345-man-behind-legal-challenge-over-bitcoin-wallet-and-access-to-council-owned-landfill-site-says-fight-far-from-over-after-court-of-appeal-rebuff) (dont les 117 000 livres de frais). Rachat et panneaux solaires : [Tom's Hardware](https://www.tomshardware.com/tech-industry/cryptocurrency/landfill-concealing-8-000-bitcoins-valued-at-usd780m-to-transform-into-a-solar-farm-but-man-now-wishes-to-buy-the-site). Fouilles abandonnées : [Bitcoin.com](https://news.bitcoin.com/the-man-who-threw-away-900-million-and-spent-12-years-trying-to-dig-it-back-up-49201/). Faits lus dans des résultats de recherche. Limites : « un milliard de dollars » est un calcul au cours record d'octobre 2025 (8 000 × environ 126 000 $), le trésor vaut environ 390 M$ fin décembre 2026 ; certaines sources disent 7 500 bitcoins ; les récits divergent sur qui a porté le sac, donc la vidéo n'accuse personne.
 
+## Série 3 : argent et faits divers, avec questions au spectateur
+
+Chaque vidéo pose une question dans les dix premières secondes, une ou deux au milieu, et une à la fin. Les choix sont numérotés pour qu'on puisse répondre d'un chiffre en commentaire.
+
+| Dossier | Accroche | Questions posées |
+|---|---|---|
+| `visio` | Dans cet appel vidéo, une seule personne est réelle | Laquelle ? Tu réponds ? Méfié à partir du combientième virement ? Tu fais quoi ? Ma voix est vraie ? |
+| `sandwich` | Cent millions de dollars de diamants volés en un week-end | Gant, téléphone ou sandwich ? Comment tu rentres ? Tu pars où ? Tu l'aurais fini ? |
+| `banane` | Cette banane a coûté six millions de dollars | Tu mettrais combien ? Tu continues ? Qui est le plus malin : 1, 2 ou 3 ? |
+
+**Visio (Arup, Hong Kong, 2024).** 15 virements vers 5 comptes, environ 25 millions de dollars, tous les autres participants étaient faux : [Fortune](https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/), [CFO Dive](https://www.cfodive.com/news/scammers-siphon-25m-engineering-firm-arup-via-ai-deepfake-cfo/716501/). Les sources divergent sur l'argent récupéré : la vidéo dit seulement « aucune arrestation annoncée ». À revérifier avant publication.
+
+**Sandwich (Anvers, février 2003).** Plus de 100 millions de dollars selon [Guinness](https://www.guinnessworldrecords.com/world-records/112164-largest-diamond-heist), d'autres estimations sont plus basses. Bureau loué, sac jeté dans un bois, ticket de caisse, sandwich au salami, ADN, dix ans de prison : [National Geographic](https://www.nationalgeographic.com/culture/article/130509-diamond-heist-crime-jewel-thief), [Wikipédia](https://en.wikipedia.org/wiki/Antwerp_diamond_heist). Aucun nom réel.
+
+**Banane (New York, novembre 2024).** 6,2 millions de dollars avec les frais, estimation haute 1,5 million : [NPR](https://www.npr.org/2024/11/21/nx-s1-5199568/a-duct-taped-banana-sells-for-6-2-million-at-an-art-auction). Mangée à Hong Kong : [NPR](https://npr.org/2024/11/29/nx-s1-5210800/6-million-banana-art-piece-eaten). Promesse de 100 000 bananes : [Artnet](https://news.artnet.com/market/justin-sun-banana-vendor-2577590). Le vendeur en larmes n'a pas pu être confirmé : pas utilisé.
+
+L'ordre de publication est dans `longs/publication.md`.
+
 ## Faits vérifiés et limites
 
 **Collant.** La télé suédoise était en noir et blanc, avec une seule chaîne. Un expert a proposé de tendre un bas nylon sur l'écran pour voir en couleur, et des milliers de gens ont essayé : [Hoaxes.org](https://hoaxes.org/archive/permalink/instant_color_tv), [SVT](https://www.svt.se/nyheter/inrikes/farg-tv-borjade-som-ett-aprilskamt). Faits lus dans des résultats de recherche, ces deux pages étant bloquées depuis la session. « Collant » simplifie « bas nylon ».
