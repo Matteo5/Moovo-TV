@@ -1,8 +1,8 @@
 # Liste de publication
 
-Ordre de passage sur TikTok. Chaque soir à 20 h 23, la tâche « Programmer les vidéos 2.5D sur TikTok » prend la première vidéo « en attente » et la place sur le prochain créneau libre (18 h 30 ou 20 h). Cocher la colonne « État » après programmation.
+Ordre de passage sur TikTok et YouTube. Chaque soir à 20 h 23, la tâche « Programmer les vidéos 2.5D sur TikTok et YouTube » prend les vidéos « en attente » et remplit les places libres : TikTok à 18 h 30 et 20 h, YouTube à 17 h, une par jour. Publication automatique, jamais de notification.
 
-Compte Buffer gratuit : 10 publications programmées au maximum par chaîne. TikTok se publie seul. YouTube automatique est bloqué par Buffer sur l'offre gratuite : les versions YouTube restent en brouillon.
+Compte Buffer gratuit : 10 publications programmées au maximum par chaîne. Buffer refuse en ce moment la publication automatique sur YouTube avec cette offre (dernier essai le 31/12/2026) : la tâche réessaie chaque soir.
 
 | # | Vidéo | Brouillon TikTok | Brouillon YouTube | État |
 |---|---|---|---|---|
