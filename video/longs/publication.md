@@ -13,6 +13,7 @@ Compte Buffer gratuit : 10 publications programmées au maximum par chaîne. Buf
 | 5 | La télé qui coupait Internet | `6b361f8c066df54c82fb911f` | `6b361f9ebb0f54f22dc79fc4` | en attente |
 | 6 | Le collant sur la télé | `6b361f8f2d966fc1e31937ed` | `6b361fa0066df54c82fba15c` | en attente |
 | 7 | 25 millions en visio | `6b364f7e066df54c82109e4b` | `6b364f80066df54c8210a019` | en attente |
+| 8 | Le sandwich à 100 millions | `6b367ca35871fb99d5f0f85a` | `6b367dc72d966fc1e3459219` | en attente |
 
 ## À vérifier avant de programmer
 
