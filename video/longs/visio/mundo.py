@@ -32,7 +32,7 @@ def E4(): day(60, 1.9); room('#1E9AA8', '#1A8C9A', '#8A9AE0'); key(fc_=20)
 def F1(): work(True); key(fc_=20)
 def F2(): day(60, 1.9); room('#3E6AD8', '#365EC8', '#9AA8F0'); desk((0, .95, 0), 2.6, '#FF3EA5', '#F3F5FF', .84); caixa('sgn', (2.0, .08, .50), (0, 2.38, 3.0), mat('sgn', '#1B2A66', rug=.6), bis=.05); letreiro('LE SIÈGE', (0, 2.30, 3.0), 1.5, '#FFD23F'); key(fc_=20)
 def G1():
-    day(200, 2.8); caixa('sea', (40, 26, .1), (0, 10, -.05), mat('sea', '#2E8CE8', rug=.15, esp=.8)); caixa('dock', (14, 2.0, .20), (0, -.3, .0), TR3('#E8D0B8', .9), bis=.02); caixa('pod', (5.0, 1.8, .55), (0, 3.4, .25), TR3('#E0B8A0', .9), bis=.05)
+    day(200, 2.8); caixa('sea', (40, 26, .1), (0, 10, -.05), mat('sea', '#2E8CE8', rug=.15, esp=.8)); caixa('dock', (14, 2.0, .20), (0, -.3, -.10), TR3('#E8D0B8', .9), bis=.02); caixa('pod', (5.0, 1.8, .55), (0, 3.4, .25), TR3('#E0B8A0', .9), bis=.05)
     key(y=-2.2, fa=50, fb=44)
 def G2():
     night(60, 1.5); floor('terra', '#6A74B8', 1.2, .5); wall('#4A5AA8', '#42509A', 2.2, 5., .60, 18); [caixa('jl', (12, .04, .05), (0, 2.13, .6 * i), mat('jl', '#2C3876')) for i in range(9)]; b = mat('bar', '#8A9AD8', rug=.3, met=.3, esp=.6); [cil('bar', .045, 4.4, (-2.4 + .40 * i, .95, 2.2), b) for i in range(13)]; [caixa('bh', (6, .10, .10), (0, .95, z), b, bis=.02) for z in (.25, 3.35)]

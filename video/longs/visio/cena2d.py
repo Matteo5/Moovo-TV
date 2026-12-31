@@ -112,7 +112,7 @@ def E1(Q, q):
         u = (q - a) / 14.; i = n % 5
         if 0 <= u < 1: parede(Q, q, fly((0, .5, 1.6), (-1.25 + .625 * i, 1.4, 1.5), u, .55), 1., lambda c: dollar(c, 0, 0, .55, 30 * u), (-.5, .5, -.4, .4))
     [parede(Q, q, (-1.25 + .625 * i, 1.42, 1.62), 1., lambda c: (c.drawPath(el(0, 0, .15, .15), F(WHT)), c.drawPath(el(0, 0, .15, .15), S(.03)), word(c, str(i + 1), 0, .01, .20, TR, .2)), (-.25, .25, -.25, .25)) for i in range(5)]; pinta(Q, q, _e1()); n = sum(q >= a for a in VIR); big(Q, q, 940, 957, 'IL PAIE…', 290, 160, WHT)
-    if n: l = VIR[n - 1]; k = 1 + .25 * max(0, 1 - (q - l) / 6.); Q.pinta(lambda c: (c.save(), c.translate(540, 290), c.scale(k, k), letra(c, 'VIREMENT %d' % n, 0, 0, 118, GLD if n < 15 else RED, TR, .12), c.restore()))
+    if n: l = VIR[n - 1]; k = 1 + .25 * max(0, 1 - (q - l) / 6.); Q.pinta(lambda c: (c.save(), c.translate(540, 290), c.scale(k, k), letra(c, 'VIREMENT %d' % n, 0, 0, 96, GLD if n < 15 else RED, TR, .12), c.restore()))
     big(Q, q, 1030, 1070, '5 COMPTES', 450, 124, WHT)
 M_ = lambda P, K, C, a, b, U=.70, **k: A_('moovo', P, K, C, a, b, U=U, sem=3, **k)
 @uma

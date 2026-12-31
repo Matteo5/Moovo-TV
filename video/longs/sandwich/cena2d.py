@@ -53,7 +53,7 @@ def B2(Q, q): pinta(Q, q, _b2()); big(Q, q, 346, 380, 'SOUS LE QUARTIER…', 290
 def ico(c, i, q):
     b = ret(-.50, -.44, .50, .44, .10); c.drawPath(b, F(('#1E50D8', '#7648D8', '#C2388A', '#1E8CB8')[i])); c.drawPath(b, S(.05)); c.translate(0, -.09)
     if i == 0: z = ret(-.20, -.24, .20, .22, .03); c.drawPath(z, F('#C8D4F0')); c.drawPath(z, S(.04)); c.drawPath(el(0, 0, .10, .10), S(.045, '#5A6690'))
-    elif i == 1: word(c, '* * * *', 0, .06, .30, GLD, .8); c.drawPath(ret(-.34, -.18, .34, .16, .05), S(.03, WHT))
+    elif i == 1: word(c, '* * * *', 0, .06, .26, GLD, .54); c.drawPath(ret(-.34, -.18, .34, .16, .05), S(.03, WHT))
     elif i == 2: [c.drawPath(el(0, 0, r, r), S(.035, ('#FF8AC8', WHT)[(q // 4 + k) % 2])) for k, r in enumerate((.07, .15, .23))]
     else: z = ret(-.24, -.14, .10, .14, .04); c.drawPath(z, F(WHT)); c.drawPath(z, S(.04)); z = pol([(.10, -.05), (.26, -.15), (.26, .15), (.10, .05)]); c.drawPath(z, F(WHT)); c.drawPath(z, S(.04)); (q // 6) % 2 and c.drawPath(el(-.16, -.06, .035, .035), F('#FF3040'))
     word(c, ('PORTE BLINDÉE', 'CODE SECRET', 'CAPTEURS', 'CAMÉRAS')[i], 0, .40, .125, WHT, .86)
