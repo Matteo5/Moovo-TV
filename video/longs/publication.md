@@ -12,8 +12,10 @@ Compte Buffer gratuit : 10 publications programmées au maximum par chaîne. Tik
 | 4 | Le mannequin | `6b361f8abb0f54f22dc79a4e` | `6b361f9b066df54c82fb9da5` | en attente |
 | 5 | La télé qui coupait Internet | `6b361f8c066df54c82fb911f` | `6b361f9ebb0f54f22dc79fc4` | en attente |
 | 6 | Le collant sur la télé | `6b361f8f2d966fc1e31937ed` | `6b361fa0066df54c82fba15c` | en attente |
+| 7 | 25 millions en visio | `6b364f7e066df54c82109e4b` | `6b364f80066df54c8210a019` | en attente |
 
 ## À vérifier avant de programmer
 
 - **Louvre** : les bijoux n'ont pas été retrouvés depuis. Les suspects restent présumés innocents.
 - **35 milliards** et **Un milliard à la poubelle** parlent toutes les deux de bitcoin : ne pas les publier le même jour.
+- **25 millions en visio** : toujours aucune arrestation annoncée dans l'affaire Arup.
