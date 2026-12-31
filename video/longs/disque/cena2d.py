@@ -103,7 +103,7 @@ def D2(Q, q): pinta(Q, q, _d2()); big(Q, q, 752, 770, 'VITE !', 290, 170, WHT); 
 @uma
 def _e1(): return [I_((-.55, .0), {798: dict(r=0, E=(-.24, -.05), D=(.24, -.05), cab=8), 822: dict(r=170, E=(-.4, .4), D=(.4, .4), cab=0), 862: dict(E=(-.62, -.45), D=(.62, -.45)), 900: dict(E=(-.72, -.1), D=(.72, -.1)), 916: dict(r=20, cab=8)}, [(798, 'triste'), (916, 'cansado')], 798, 931)]
 def E1(Q, q):
-    pinta(Q, q, _e1()); tag(Q, q, 808, 856, 'QUELQUE PART…', (.3, 3.0, 1.3), 60, -560, 100, '#1E8CFF')
+    pinta(Q, q, _e1()); tag(Q, q, 808, 856, 'QUELQUE PART…', (1.25, 3.0, 1.9), 40, -520, 100, '#1E8CFF')
     if 858 <= q: big(Q, q, 858, 931, (euros(q, 858, 884, 1400000) if q < 884 else '1 400 000'), 270, 170, GLD); big(Q, q, 886, 931, 'TONNES !', 440, 150, WHT)
 def plan2(c, s, q): z = ret(-.40, .70, .40, 1.22, .02); c.drawPath(z, F('#FFF6E0')); c.drawPath(z, S(.04)); [c.drawPath(ret(a, b, a + .20, b + .16), S(.018, '#7A8AC8')) for a in (-.34, -.10, .14) for b in (.76, .98)]; c.drawPath(ret(.14, .98, .34, 1.14), F('#FF5A4A')); [c.drawLine(.18, 1.01 + d, .30, 1.11 - d, S(.03, WHT)) for d in (0, .10)]; hand(c, s.J['E']); hand(c, s.J['D'])
 @uma
